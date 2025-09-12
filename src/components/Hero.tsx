@@ -1,4 +1,6 @@
 // src\components\Hero.tsx
+"use client";
+
 type HeroProps = {
     title?: string;
     subheading?: string;
